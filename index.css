@@ -1,0 +1,93 @@
+
+  body {
+    height: 100vh;
+    margin: 0;
+    background: #A0E4A5; /* fallback solid color */
+    background: radial-gradient(
+      circle,
+      rgba(160, 228, 165, 1) 0%,
+      rgba(157, 152, 233, 1) 100%
+    );
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+
+ .list-group {
+    max-width: 400px; 
+    margin-left: 1%; 
+    margin-top: 1%
+ }
+
+
+.card-img-side {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center; 
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* spreads content top to bottom */
+}
+
+
+.list-group-item.active {
+  background-color: #A0E4A5;
+  color:black;
+  border:none;
+}
+
+/* small round avatars */
+.avatar {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border: 2px solid #fff;  /* white ring */
+  display: block;
+}
+
+/* overlap effect */
+.avatar-stack {
+  display: flex;
+}
+.avatar-stack .avatar:not(:first-child) {
+  margin-left: -8px;  /* adjust overlap */
+}
+
+
+.btn-group {
+  margin-bottom: 2%;
+  width: 340px;
+}
+
+/* Equal-height friend cards (desktop/tablet), natural height on mobile */
+@media (min-width: 768px) {
+  .friend-card {
+    height: 200px;           /* consistent height */
+    overflow: hidden;        /* crop overflow */
+  }
+
+  /* Make the inner row fill the card’s height */
+  .friend-card > .row {
+    height: 100%;
+    align-items: stretch;    /* reinforce stretching across cols */
+  }
+
+  /* Image fills the whole image column and crops nicely */
+  .friend-card .card-img-side {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;          /* ensure no inline-gap quirks */
+  }
+
+  /* Tidy vertical spacing on the text side */
+  .friend-card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}

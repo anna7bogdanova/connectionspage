@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends</title>
+    <link rel="icon" href="assets/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+
+<!----- Navbar section - final -------->
+<nav class="navbar sticky-top navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/index.html">
+      <img src="assets/logo.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">
+      SocialConnect
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+      data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Feed</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">My profile</a></li>
+        <li class="nav-item"><a class="nav-link active" href="/friends.html">Friends</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Inbox <span class="badge bg-light text-dark">4</span></a></li>
+      </ul>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Settings</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Logout</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<h1 class="display-4 my-3 px-3">Friend Suggestions</h1>
+
+
+<!-- Layout -->
+<div class="container py-3">
+  <div class="row g-3">
+    <!-- Sidebar -->
+    <aside class="col-12 col-lg-4">
+      <ul class="list-group">
+        <a class="list-group-item d-flex justify-content-between align-items-center" href="friendrequests.html">
+          Friend Requests
+          <span class="badge text-bg-primary rounded-pill">3</span>
+        </a>
+        <a class="list-group-item d-flex justify-content-between align-items-center active" href="friendsuggestions.html">
+          Suggestions
+          <span class="badge text-bg-primary rounded-pill">15</span>
+        </a>
+        <a class="list-group-item d-flex justify-content-between align-items-center" href="allfriends.html">
+          All Friends
+          <span class="badge text-bg-primary rounded-pill">117</span>
+        </a>
+      </ul>
+    </aside>
+
+
+    <!-- Cards -->
+    <main class="col-12 col-lg-8">
+
+      <!-- Card 1 -->
+      <div class="card mb-3 friend-card">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-12 col-md-4">
+            <img 
+              src="assets/Melbourne-Branding-Photography_professional_headshots-Huss-52-3-web.webp" 
+              class="rounded-start card-img-side" 
+              alt="Portrait of Matthew Bryson">
+          </div>
+          <div class="col-12 col-md-8">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title mb-1">Matthew Bryson</h5>
+              <p class="card-text mb-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, ab!</p>
+              <div class="d-flex align-items-center gap-2 mt-auto">
+                <div class="avatar-stack">
+                  <img src="assets/AW5A8534.jpg" alt="Friend 1" class="rounded-circle avatar">
+                  <img src="assets/Headshot-Photographer-London-UK-Ian-Kobylanki-292.jpg" alt="Friend 2" class="rounded-circle avatar">
+                </div>
+                <span class="badge rounded-pill bg-dark text-body-secondary">2 mutual friends</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card mb-3 friend-card">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-12 col-md-4">
+            <img 
+              src="assets/premium_photo-1690407617542-2f210cf20d7e.jpeg" 
+              class="rounded-start card-img-side" 
+              alt="Portrait of Georgina Doyle">
+          </div>
+          <div class="col-12 col-md-8">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title mb-1">Georgina Doyle</h5>
+              <p class="card-text mb-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, perspiciatis dignissimos!</p>
+              <div class="d-flex align-items-center gap-2 mt-auto">
+                <div class="avatar-stack">
+                  <img src="assets/selfie_lighting_2.jpg" alt="Friend 1" class="rounded-circle avatar">
+                  <img src="assets/istockphoto-1394347360-612x612.jpg" alt="Friend 2" class="rounded-circle avatar">
+                  <img src="assets/friends.jpg" alt="Friend 3" class="rounded-circle avatar">
+                </div>
+                <span class="badge rounded-pill bg-dark text-body-secondary">7 mutual friends</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card mb-3 friend-card">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-12 col-md-4">
+            <img 
+              src="assets/friends.jpg" 
+              class="rounded-start card-img-side" 
+              alt="Portrait of Jordan Miles">
+          </div>
+          <div class="col-12 col-md-8">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title mb-1">Jordan Miles</h5>
+              <p class="card-text mb-2">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+              <div class="d-flex align-items-center gap-2 mt-auto">
+                <div class="avatar-stack">
+                  <img src="assets/friends.jpg" alt="Friend 1" class="rounded-circle avatar">
+                  <img src="assets/istockphoto-1394347360-612x612.jpg" alt="Friend 2" class="rounded-circle avatar">
+                  <img src="assets/Headshot-Photographer-London-UK-Ian-Kobylanki-292.jpg" alt="Friend 3" class="rounded-circle avatar">
+                </div>
+                <span class="badge rounded-pill bg-dark text-body-secondary">4 mutual friends</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card mb-3 friend-card">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-12 col-md-4">
+            <img 
+              src="assets/Brandon+Andre+-+Headshot+Los+Angeles+na4-3.webp" 
+              class="rounded-start card-img-side" 
+              alt="Portrait of Olivia King">
+          </div>
+          <div class="col-12 col-md-8">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title mb-1">Olivia King</h5>
+              <p class="card-text mb-2">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+              <div class="d-flex align-items-center gap-2 mt-auto">
+                <div class="avatar-stack">
+                  <img src="assets/friends.jpg" alt="Friend 1" class="rounded-circle avatar">
+                  <img src="assets/istockphoto-1394347360-612x612.jpg" alt="Friend 2" class="rounded-circle avatar">
+                  <img src="assets/Headshot-Photographer-London-UK-Ian-Kobylanki-292.jpg" alt="Friend 3" class="rounded-circle avatar">
+                  <img src="assets/Melbourne-Branding-Photography_professional_headshots-Huss-52-3-web.webp" alt="Friend 3" class="rounded-circle avatar">
+
+                </div>
+                <span class="badge rounded-pill bg-dark text-body-secondary">10+ mutual friends</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="btn-group" role="group" aria-label="Basic outlined example">
+  <button type="button" class="btn btn-light">1</button>
+  <button type="button" class="btn btn-light">2</button>
+  <button type="button" class="btn btn-light">3</button>
+  <button type="button" class="btn btn-light">4</button>
+  <button type="button" class="btn btn-light">Next</button>
+    </main>
+  </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js" integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js" integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V" crossorigin="anonymous"></script>
+
+</body>
+</html>
